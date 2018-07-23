@@ -1,4 +1,4 @@
-# Here is the requirements for User Registration.
+# Here is the requirements for User Registration. (Refer Design PDF)
 
 ## User Registration Form
 
