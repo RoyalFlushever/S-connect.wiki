@@ -1,0 +1,1 @@
+# Here is the requirements for User Registration.
