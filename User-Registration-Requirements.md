@@ -1,1 +1,19 @@
 # Here is the requirements for User Registration.
+
+## User Registration Form
+
+### Facilitator: - District Personnel
+Page 7.
+
+### Site Facilitator: - School Administrators
+Page 8.
+
+### Mentor: the ability to monitor and edit/revise a students’s / individual’s self-monitoring goal.
+Page 9.
+
+
+There should be db for other registration issues.
+
+***
+
+Please be careful to handle toast, alert(modal) for user action (for example, when choose role, toast will be good for informing user select the role 'Facilitator')
